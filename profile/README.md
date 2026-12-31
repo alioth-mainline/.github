@@ -26,40 +26,6 @@ Redmi K40 / Mi 11X (`alioth`, Qualcomm SM8250-AC / Snapdragon 870).
 | Thermal / PowerStats | yes | Mainline Rust Thermal HAL (`VIRTUAL-SKIN` + PMIC/TSENS) and PowerStats HAL |
 | Deep sleep | yes | `s2idle` (`TARGET_SUPPORTS_SUSPEND := true`) |
 
-## Repositories
-
-Use the drop-in local manifest from `https://github.com/romiyusnandar/local_manifests_alioth_mainline`
-(branch `lineage-24.0`) alongside `me-cafebabe-aosp-mainline/local_manifests` (`lineage-24.0`).
-
-| Path | Source | Branch |
-|------|--------|--------|
-| `device/xiaomi/alioth_mainline` | `https://github.com/alioth-mainline/android_device_xiaomi_alioth_mainline` | `lineage-24.0` |
-| `device/mainline/qcom-common` | `https://github.com/alioth-mainline/android_device_mainline_qcom-common` | `lineage-24.0` |
-| `kernel/mainline/sm8250-mainline` | `https://github.com/alioth-mainline/android_kernel_mainline_sm8250-mainline` | `alioth-v7.4` (or `alioth-v7.4-ksu`) |
-| `vendor/qcom/opensource/camera-kernel` | `https://github.com/alioth-mainline/android_vendor_qcom_opensource_camera-kernel` | `alioth-7.4` |
-| `hardware/mainline/common` | `https://github.com/alioth-mainline/android_hardware_mainline_common` | `lineage-24.0` |
-| `hardware/mainline/qcom` | `https://github.com/alioth-mainline/android_hardware_mainline_qcom` | `lineage-24.0` |
-| `hardware/mainline/qcom-experimental` | `https://github.com/alioth-mainline/android_hardware_mainline_qcom-experimental` | `lineage-24.0` |
-| `hardware/mainline/xiaomi` | `https://github.com/alioth-mainline/android_hardware_mainline_xiaomi` | `lineage-24.0` |
-| `external/v4l2_codec2` | `https://github.com/alioth-mainline/android_external_v4l2_codec2` | `lineage-24.0` |
-| `hardware/dolby` | `https://github.com/alioth-mainline/android_hardware_dolby` | `lineage-24.2` |
-| `vendor/xiaomi/alioth` | `https://github.com/alioth-mainline/android_vendor_xiaomi_alioth` | `lineage-24.0` |
-| `vendor/xiaomi/sm8250-common` | `https://github.com/alioth-mainline/android_vendor_xiaomi_sm8250-common` | `lineage-24.0` |
-
-Display and GPU (`external/mesa`, `external/drm_hwcomposer-upstream`, `hardware/qcom-caf/sm8850/display/hal`,
-and `vendor/qcom/opensource/commonsys-intf/display`) are tracked from `https://github.com/mainline-kona`.
-
-## Kernel
-
-Uses mainline Linux `7.4` (`alioth-v7.4`, with optional KernelSU variant on
-`alioth-v7.4-ksu`).
-
-## Build
-
-    source build/envsetup.sh
-    breakfast alioth_mainline
-    m bacon
-
 ## Known issues
 
 - Camera: MiuiCamera is not yet stable on mainline (proprietary Adreno OpenCL /
